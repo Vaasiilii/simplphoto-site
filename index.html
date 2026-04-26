@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Simplphoto — Manual Camera, Stop Motion, and Collage for iPhone</title>
   <meta name="description" content="Simplphoto is an iPhone photo app with manual camera controls, stop motion capture, collage tools, and local-first storage.">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
   <style>
     :root {
       --bg: #0b0d12;
@@ -37,11 +39,7 @@
       gap: 16px; min-height: 72px;
     }
     .brand { display: flex; align-items: center; gap: 12px; color: var(--text); font-weight: 700; font-size: 20px; }
-    .brand-mark {
-      width: 36px; height: 36px; border-radius: 10px;
-      background: linear-gradient(135deg, #7aa2ff, #bfd6ff);
-      box-shadow: 0 12px 30px rgba(122,162,255,0.28);
-    }
+    .brand-mark { width: 36px; height: 36px; border-radius: 10px; object-fit: cover; display: block; box-shadow: 0 12px 30px rgba(0,0,0,0.22); border: 1px solid rgba(255,255,255,0.08); }
     .navlinks { display: flex; gap: 18px; flex-wrap: wrap; }
     .navlinks a { color: var(--muted); }
     .navlinks a.active, .navlinks a:hover { color: var(--text); }
@@ -83,6 +81,8 @@
     .small { font-size: 14px; color: var(--muted); }
     .eyebrow { text-transform: uppercase; font-size: 12px; letter-spacing: .08em; color: var(--accent-2); margin-bottom: 10px; }
     .stack > * + * { margin-top: 14px; }
+    .hero-icon-card { display: flex; align-items: center; justify-content: center; min-height: 220px; }
+    .hero-icon { width: min(220px, 100%); aspect-ratio: 1 / 1; object-fit: cover; border-radius: 28px; box-shadow: 0 24px 60px rgba(0,0,0,0.34); border: 1px solid rgba(255,255,255,0.08); }
     @media (max-width: 900px) {
       .hero-grid, .grid-3, .kpi { grid-template-columns: 1fr; }
       .nav { padding: 10px 0; align-items: flex-start; flex-direction: column; }
@@ -94,7 +94,7 @@
   <header class="header">
     <div class="container nav">
       <a class="brand" href="./">
-        <span class="brand-mark" aria-hidden="true"></span>
+        <img class="brand-mark" src="logo.png" alt="Simplphoto app icon">
         <span>Simplphoto</span>
       </a>
       <nav class="navlinks">
@@ -111,13 +111,16 @@
         <div>
           <div class="badge">App Store website bundle</div>
           <h1>Manual camera control without the usual clutter.</h1>
-          <p class="lead">Simplphoto is an iPhone photo app that combines manual camera controls, stop motion capture, and collage tools in one workflow. This site is intended for App Store submission and public support information.</p>
+          <p class="lead">Simplphoto is an iPhone photo app that combines manual camera controls, stop motion capture, and collage tools in one workflow. This site is intended for App Store submission, public support information, and direct links required in App Store Connect.</p>
           <div class="actions">
             <a class="button primary" href="support/">Open Support Page</a>
             <a class="button" href="privacy/">Read Privacy Policy</a>
           </div>
         </div>
         <div class="stack">
+          <div class="card hero-icon-card">
+            <img class="hero-icon" src="logo.png" alt="Simplphoto app icon">
+          </div>
           <div class="card">
             <div class="eyebrow">Included pages</div>
             <h3>Three public URLs</h3>
