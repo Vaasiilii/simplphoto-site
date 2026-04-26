@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Simplphoto</title>
+  <meta name="description" content="Privacy Policy for Simplphoto.">
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --panel: #121722;
+      --text: #edf2ff;
+      --muted: #b3bfd8;
+      --line: rgba(255,255,255,0.08);
+      --accent: #7aa2ff;
+      --accent-2: #9ec5ff;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif; background: linear-gradient(180deg, #090b10 0%, #0f1420 100%); color: var(--text); line-height: 1.6; }
+    a { color: var(--accent-2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+    .header { position: sticky; top: 0; z-index: 10; background: rgba(8,10,14,0.78); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; }
+    .brand { display: flex; align-items: center; gap: 12px; color: var(--text); font-weight: 700; font-size: 20px; }
+    .brand-mark { width: 36px; height: 36px; border-radius: 10px; background: linear-gradient(135deg, #7aa2ff, #bfd6ff); box-shadow: 0 12px 30px rgba(122,162,255,0.28); }
+    .navlinks { display: flex; gap: 18px; flex-wrap: wrap; }
+    .navlinks a { color: var(--muted); }
+    .navlinks a.active, .navlinks a:hover { color: var(--text); }
+    .hero { padding: 72px 0 28px; }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 24px; align-items: start; }
+    .badge { display: inline-block; padding: 8px 12px; border-radius: 999px; background: rgba(122,162,255,0.12); border: 1px solid rgba(122,162,255,0.22); color: var(--accent-2); font-size: 13px; font-weight: 600; }
+    h1 { margin: 18px 0 14px; font-size: clamp(34px, 5vw, 54px); line-height: 1.05; letter-spacing: -0.03em; }
+    h2 { margin: 0 0 10px; font-size: 28px; }
+    h3 { margin: 0 0 10px; font-size: 20px; }
+    p { margin: 0 0 14px; color: var(--muted); }
+    .section { padding: 20px 0 28px; }
+    .card { background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.025)); border: 1px solid var(--line); border-radius: 20px; padding: 22px; box-shadow: 0 20px 40px rgba(0,0,0,0.18); }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .list { margin: 0; padding-left: 20px; color: var(--muted); }
+    .list li + li { margin-top: 10px; }
+    .small { font-size: 14px; color: var(--muted); }
+    .footer { border-top: 1px solid var(--line); margin-top: 28px; }
+    .footerbox { display: flex; justify-content: space-between; gap: 16px; align-items: center; padding: 24px 0 40px; }
+    @media (max-width: 900px) {
+      .hero-grid, .grid-2 { grid-template-columns: 1fr; }
+      .nav { padding: 10px 0; align-items: flex-start; flex-direction: column; }
+      .footerbox { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="../">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Simplphoto</span>
+      </a>
+      <nav class="navlinks">
+        <a href="../">Home</a>
+        <a href="../support/">Support</a>
+        <a class="active" href="./">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge">Privacy Policy URL page</div>
+          <h1>Privacy Policy</h1>
+          <p>Effective date: April 26, 2026</p>
+          <p>This policy describes how Vasilii Andreev handles information in relation to Simplphoto.</p>
+        </div>
+        <aside class="card">
+          <h3>Summary</h3>
+          <p>Simplphoto is intended as a local-first photo application. In the current build workflow, user content is intended to remain on the device unless the user explicitly exports or shares it using iOS system features.</p>
+          <p class="small">Review this policy before each release. If the app later adds analytics, advertising, sign-in, cloud services, or third-party SDKs, this policy should be updated before publication.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <article class="card">
+          <h3>1. Information we collect</h3>
+          <p>In the current build workflow, the app does not require account creation and is not intended to collect personal information for transmission to a developer-operated backend service.</p>
+        </article>
+        <article class="card">
+          <h3>2. Device permissions</h3>
+          <ul class="list">
+            <li><strong>Camera access</strong> is used to capture photos and stop motion frames.</li>
+            <li><strong>Photos / Photo Library access</strong> is used only when the user chooses to import media from the library or export media back to the library.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>3. On-device storage</h3>
+          <p>The app stores captured or created media locally on the device. Basic preferences may also be stored locally using standard iOS storage mechanisms.</p>
+        </article>
+        <article class="card">
+          <h3>4. Analytics, advertising, and tracking</h3>
+          <p>In the current version of this policy, the app is not intended to include third-party analytics SDKs, advertising SDKs, or account-based tracking mechanisms.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <article class="card">
+          <h3>5. Sharing of information</h3>
+          <p>The developer does not sell user data. Media may be shared only when the user explicitly uses iOS system sharing, export, or save-to-Photos features.</p>
+        </article>
+        <article class="card">
+          <h3>6. Third-party platforms and Apple services</h3>
+          <p>When users distribute, back up, or manage content through Apple services or other selected destinations, those services may process data under their own terms and privacy policies.</p>
+        </article>
+        <article class="card">
+          <h3>7. Children’s privacy</h3>
+          <p>The app is not intended to knowingly collect personal information from children through a developer-operated backend in the current workflow.</p>
+        </article>
+        <article class="card">
+          <h3>8. Changes to this policy</h3>
+          <p>This policy may be updated from time to time. If the app’s data practices change, the policy should be revised before the updated version is released.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container card">
+        <h2>9. Contact</h2>
+        <p>For privacy questions, contact: <a href="mailto:simplphoto.support@gmail.com">simplphoto.support@gmail.com</a></p>
+        <p>Developer: Vasilii Andreev</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footerbox">
+      <div>
+        <strong>Simplphoto</strong><br>
+        <span class="small">Privacy Policy page for App Store Connect.</span>
+      </div>
+      <div class="small">© 2026 Vasilii Andreev</div>
+    </div>
+  </footer>
+</body>
+</html>
